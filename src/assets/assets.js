@@ -175,7 +175,7 @@ export const projects = [
     image: projectImg4,
     tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Markdown"],
     icons: [FaReact, FaCloud],
-    demo: "#",
+    demo: "https://portfolio-website-one-blond-lvfircy8n4.vercel.app/",
     code: "https://github.com/02793mayank/Portfolio-website",
   },
 
