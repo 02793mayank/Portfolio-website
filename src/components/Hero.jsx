@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { assets } from "../assets/assets";
+import { FaDownload } from "react-icons/fa";
 const Hero = () => {
   return (
     <motion.div
@@ -36,6 +37,14 @@ const Hero = () => {
               className="px-6 py-3 border border-purple rounded-lg font-medium hover:bg-purple/20 transition decoration-purple-300"
             >
               Contact Me
+            </a>
+            <a
+              href="/Mayank_Sahu_Resume.pdf"
+              download="Mayank_Sahu_Resume.pdf"
+              className="inline-flex items-center gap-2 px-6 py-3 border border-purple rounded-lg font-medium text-white hover:bg-purple/20 transition duration-300"
+            >
+              <FaDownload />
+              Download Resume
             </a>
           </div>
         </div>
