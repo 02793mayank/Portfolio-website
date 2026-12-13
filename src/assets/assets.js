@@ -17,16 +17,34 @@ import {
 } from "react-icons/fa";
 
 import profileImg from "../assets/profile.avif";
-import projectImg1 from "../assets/project1.avif";
-import projectImg2 from "../assets/project2.avif";
-import projectImg3 from "../assets/project3.avif";
-import projectImg4 from "../assets/project4.avif";
-import projectImg5 from "../assets/project5.avif";
-import projectImg6 from "../assets/project6.avif";
+
+// Cloudinary Optimized Project Images
+
+const projectImg1 =
+  "https://res.cloudinary.com/dxgf3mc0n/image/upload/f_auto,q_auto,w_800/v1797159905/project1.png";
+
+const projectImg2 =
+  "https://res.cloudinary.com/dxgf3mc0n/image/upload/f_auto,q_auto,w_800/v1797159905/project2.png";
+
+const projectImg3 =
+  "https://res.cloudinary.com/dxgf3mc0n/image/upload/f_auto,q_auto,w_800/v1797159904/project3.png";
+
+const projectImg4 =
+  "https://res.cloudinary.com/dxgf3mc0n/image/upload/f_auto,q_auto,w_800/v1797159905/project4.png";
+
+const projectImg5 =
+  "https://res.cloudinary.com/dxgf3mc0n/image/upload/f_auto,q_auto,w_800/v1797159906/project5.png";
+
+const projectImg6 =
+  "https://res.cloudinary.com/dxgf3mc0n/image/upload/f_auto,q_auto,w_800/v1797159906/project6.png";
+
+// Assets
 
 export const assets = {
   profileImg,
 };
+
+// About Information
 
 export const aboutInfo = [
   {
@@ -46,10 +64,12 @@ export const aboutInfo = [
   {
     icon: FaCode,
     title: "DSA Problems",
-    description: "I solved 400+ DSA problems across leetcode, GFG, CodeForces",
+    description: "I solved 400+ DSA problems across LeetCode, GFG, CodeForces.",
     color: "text-blue",
   },
 ];
+
+// Skills
 
 export const skills = [
   {
@@ -104,6 +124,8 @@ export const skills = [
   },
 ];
 
+// Projects
+
 export const projects = [
   {
     title: "Social Fitness",
@@ -115,6 +137,7 @@ export const projects = [
     demo: "#",
     code: "https://github.com/02793mayank/social-fitness",
   },
+
   {
     title: "NexMind",
     description:
@@ -123,7 +146,7 @@ export const projects = [
     tech: [
       "Python",
       "Flask",
-      "Rag",
+      "RAG",
       "Next.js",
       "SQLite",
       "Llama 3.2",
@@ -144,6 +167,7 @@ export const projects = [
     demo: "#",
     code: "https://github.com/02793mayank/GYMBROS",
   },
+
   {
     title: "Portfolio Website",
     description:
@@ -154,6 +178,7 @@ export const projects = [
     demo: "#",
     code: "https://github.com/02793mayank/Portfolio-website",
   },
+
   {
     title: "Josh Talks – User Moderation & Speaker Diarization Benchmarking",
     description:
@@ -177,6 +202,8 @@ export const projects = [
   },
 ];
 
+// Work Experience
+
 export const workData = [
   {
     role: "Data Analyst",
@@ -186,6 +213,7 @@ export const workData = [
       "Analyzed data from 120K+ loan customers to uncover risk patterns and customer segments using app usage, income, employment, and borrowing behavior. Developed an automated application categorization pipeline integrating Google Play Store data with Groq API, transforming large-scale customer data into actionable insights for risk assessment and data-driven business decisions.",
     color: "purple",
   },
+
   {
     role: "GET-Intern",
     company: "Jindal Steel",
