@@ -39,7 +39,7 @@ const Hero = () => {
               Contact Me
             </a>
             <a
-              href="/Mayank_Sahu_Resume.pdf"
+              href="https://res.cloudinary.com/dxgf3mc0n/image/upload/v1797163546/Mayank_Sahu_Resume.pdf"
               download="Mayank_Sahu_Resume.pdf"
               className="inline-flex items-center gap-2 px-6 py-3 border border-purple rounded-lg font-medium text-white hover:bg-purple/20 transition duration-300"
             >
